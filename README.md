@@ -239,3 +239,4 @@ Supabase Storage のバケット `files` が **Public** で作成されている
 | データベース | Supabase (PostgreSQL) |
 | リアルタイム同期 | Supabase Realtime |
 | ファイルストレージ | Supabase Storage |
+# Clipshare
